@@ -1,0 +1,22 @@
+# Node
+node_modules
+
+# Build artifacts
+dist
+lib
+lib-dts
+lib-commonjs
+lib-esm
+jest-output
+release
+temp
+*.sppkg
+.heft
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db

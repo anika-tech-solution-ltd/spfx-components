@@ -1,0 +1,25 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/spfx-serve.schema.json",
+  "port": 4321,
+  "https": true,
+  "serveConfigurations": {
+    "default": {
+      "pageUrl": "https://<YOUR_TENANT>.sharepoint.com/sites/<YOUR_SITE>/Shared%20Documents/Forms/AllItems.aspx",
+      "customActions": {
+        "6b9a5621-408b-49de-bb9d-2583a23be849": {
+          "location": "ClientSideExtension.ListViewCommandSet",
+          "properties": {}
+        }
+      }
+    },
+    "copyDurableLinkCommandSet": {
+      "pageUrl": "https://<YOUR_TENANT>.sharepoint.com/sites/<YOUR_SITE>/Shared%20Documents/Forms/AllItems.aspx",
+      "customActions": {
+        "6b9a5621-408b-49de-bb9d-2583a23be849": {
+          "location": "ClientSideExtension.ListViewCommandSet",
+          "properties": {}
+        }
+      }
+    }
+  }
+}

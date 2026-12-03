@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Elements xmlns="http://schemas.microsoft.com/sharepoint/">
+    <CustomAction
+        Title="Copy Permanent Link"
+        RegistrationId="101"
+        RegistrationType="List"
+        Location="ClientSideExtension.ListViewCommandSet"
+        ClientSideComponentId="6b9a5621-408b-49de-bb9d-2583a23be849"
+        ClientSideComponentProperties="{}">
+    </CustomAction>
+</Elements>

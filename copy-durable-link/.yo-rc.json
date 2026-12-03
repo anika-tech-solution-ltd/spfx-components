@@ -1,0 +1,23 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "whichFolder": "subdir",
+    "solutionName": "spfx-copy-durable-link",
+    "packageManager": "npm",
+    "useGulp": false,
+    "componentType": "extension",
+    "extensionType": "ListViewCommandSet",
+    "template": "none",
+    "componentName": "CopyDurableLinkCommandSet",
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.22.2",
+    "sdksVersions": {},
+    "version": "1.22.2",
+    "libraryName": "spfx-copy-durable-link",
+    "libraryId": "6d63732c-c9d6-49ee-bd93-a1c3bdeae1a5",
+    "environment": "spo",
+    "solutionShortDescription": "SPFx List View Command Set that copies a durable document ID link to the clipboard",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false
+  }
+}
