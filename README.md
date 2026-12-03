@@ -139,7 +139,7 @@ This project is licensed under the **Apache License 2.0** — see [LICENSE](./LI
 
 Built by **[Anika Tech Solution Ltd](https://github.com/anika-tech-solution-ltd)** — specialist Microsoft 365, SharePoint and Anthropic Claude consultancy.
 
-Lead: **Arvind Gupta** — Principal Consultant. 15+ years enterprise SharePoint development. Patterns derive from production engagements at BBC Media Action, Arthur Cox LLP, Deloitte Netherlands, Lincolnshire County Council, Vattenfall, Partners Capital, and Schroders plc (13 years).
+Lead: **Arvind Gupta** — Principal Consultant. 15+ years enterprise SharePoint development. Patterns derive from production engagements at Arthur Cox LLP, Deloitte Netherlands, Lincolnshire County Council, Vattenfall, Partners Capital, and Schroders plc (13 years).
 
 **Website**: [anikatechsolution.co.uk](https://anikatechsolution.co.uk)
 
